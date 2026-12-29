@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023"],
+    "paths": { "herdr": ["./.types/herdr.d.ts"] },
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "rootDir": "src",
+    "outDir": "mods/vi-copy-mode"
+  },
+  "include": ["src/**/*.ts", ".types/gpui-kit.d.ts"]
+}

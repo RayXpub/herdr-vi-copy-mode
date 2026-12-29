@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Vi Copy Mode",
+  "overlay": { "kind": "popup", "at": "top", "offset": 4, "width": 390, "height": 34 },
+  "palette": [
+    { "title": "Vi Copy Mode", "command": "mod.open", "args": { "name": "vi-copy-mode" } }
+  ]
+}

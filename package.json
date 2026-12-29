@@ -1,0 +1,18 @@
+{
+  "name": "@rayxpub/herdr-vi-copy-mode",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
+    "types": "mkdir -p .types && cp \"${HERDR_APP_HOME:-$HOME/.config/herdr-app}\"/*.d.ts .types/",
+    "build": "npm run types && tsc",
+    "watch": "npm run types && tsc --watch",
+    "test": "npm run build && node --test test.mjs"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "typescript": "~5.9.3"
+  }
+}
