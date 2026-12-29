@@ -2,6 +2,7 @@
   "name": "@rayxpub/herdr-vi-copy-mode",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "changeset": "changeset",
